@@ -1,6 +1,6 @@
 # Blue/Green & Canary Release Platform With Automated Rollback
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Ship many times a day without fleet-wide outages: statistical canary analysis, expand/contract migration checks and health-check hygiene.
 
